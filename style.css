@@ -100,7 +100,6 @@ textarea{min-height:110px;resize:vertical;line-height:1.45}
 .vb{width:100%;max-width:440px;display:block}.vb text{font-family:"Alegreya Sans",sans-serif;fill:currentColor}.vb g[role=button]{cursor:pointer}.vb g[role=button]:focus-visible{outline:3px solid var(--ink)}
 .xu{width:64px;height:64px;border-radius:50%;background:#c98d2f;border:5px solid #e8b95a;display:grid;place-items:center;color:#2a120d;font-weight:800;font-size:15px}
 .xu.s{background:#7d5a2a;border-color:#a87e40;color:#fff4e0}
-.xu::before{content:"";grid-area:1/1;width:44px;height:44px}
 .keo{display:flex;gap:10px;flex-wrap:wrap}
 .vet{display:flex;flex-direction:column-reverse;gap:8px;min-height:190px;justify-content:flex-start}
 .vet div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:center;font-size:16px}.vet .hx{--w:96px;--h:14px}
@@ -123,3 +122,6 @@ footer{background:var(--band2);color:var(--on);padding-block:36px;display:flex;f
 .hao li>span:last-child{font-size:20px;line-height:1.4}
 .hinh .hao li>span:last-child{font-size:17px}
 .vb{margin-inline:auto}
+.tolon{--w:clamp(84px,12vw,130px);--h:clamp(9px,1.3vw,14px);--g:clamp(5px,.8vw,8px)}
+.dam .tab button{border-color:var(--on)}.dam .tab button[aria-pressed=true]{background:var(--on);color:var(--band2)}
+h2:focus{outline:0;box-shadow:none}

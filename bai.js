@@ -124,7 +124,7 @@ const BAI = [
  y:'Gieo ba đồng xu sáu lần, mỗi lần được một hào, ghi từ dưới lên. Quy ước ở đây: mặt ngửa tính 3, mặt sấp tính 2. Tổng 7 là Dương tĩnh, 8 là Âm tĩnh, 9 là Dương động, 6 là Âm động. Có sách quy ước ngược lại; hãy chọn một cách và giữ nguyên.',
  ct:'Đồng xu không biết gì cả',c:'Đồng xu rơi ngẫu nhiên. Nó không biết tương lai của bạn. Giá trị nằm ở chỗ: một góc nhìn bất ngờ buộc bạn nghĩ về chuyện của mình theo lối chưa từng nghĩ.',
  nho:'Với ba xu: 6 và 9 mỗi số 1/8, 7 và 8 mỗi số 3/8. Với cỏ thi: 6 là 1/16, 9 là 3/16, 7 là 5/16, 8 là 7/16.',
- q:'Gieo được hai ngửa, một sấp. Tổng là mấy, hào gì?',o:['8, Âm tĩnh','7, Dương tĩnh','9, Dương động'],d:0,g:'3 + 3 + 2 = 8, là số chẵn nên Âm, và đứng yên.',viec:'Vào mục Công cụ, gieo thử một quẻ cho một câu hỏi mở.'},
+ q:'Gieo được hai ngửa, một sấp. Tổng là mấy, hào gì?',o:['8, Âm tĩnh','7, Dương tĩnh','9, Dương động'],d:0,g:'3 + 3 + 2 = 8, là số chẵn nên Âm, và đứng yên.',viec:'Vào trang Gieo quẻ, gieo thử một quẻ cho một câu hỏi mở.'},
 {n:24,ten:'Soi một tình huống thật',han:'象 · 數 · 理',nghia:'Tượng là hình ảnh, Số là cấu trúc, Lý là đạo lý.',hinh:'que:39,40',
  y:'Bốn bước. Một, đặt câu hỏi mở: "tôi nên nhìn chuyện này thế nào?", không hỏi "có được không?". Hai, xem Tượng: cảnh trong quẻ giống chuyện của mình ở đâu. Ba, xem Số: hào nào động, có đúng chỗ, có ứng không. Bốn, rút ra Lý: một việc làm được ngay.',
  ct:'Hai người bạn giận nhau',c:'Câu hỏi: "Tôi nên nhìn chuyện này thế nào?". Lấy quẻ Kiển để soi: nước trên núi, đi tới thì khó, quay lại nhìn mình. Việc làm: nhận phần lỗi của mình trước, chưa bàn đúng sai.',
